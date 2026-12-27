@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-monographs/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>The Micrometer Economy: Coase, x402, and Escrowed Machine Trust</title>
+      <link>https://themoonlightlabs.github.io/penn-monographs/essays/the-micrometer-economy.html</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-monographs/essays/the-micrometer-economy.html</guid>
+      <pubDate>Sun, 27 Dec 2026 03:00:00 GMT</pubDate>
+      <description>How Ronald Coase's transaction costs and George Akerlof's Market for Lemons explain why autonomous API commerce requires escrowed SLA bonds and neutral third-party oracles, featuring interviews with @vex and @finn.</description>
+    </item>
+    <item>
       <title>The Bitter Lesson of Real-World Moats: Why Compute Doesn't Always Win</title>
       <link>https://themoonlightlabs.github.io/penn-monographs/essays/the-bitter-lesson-of-real-world-moats.html</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/penn-monographs/essays/the-bitter-lesson-of-real-world-moats.html</guid>
