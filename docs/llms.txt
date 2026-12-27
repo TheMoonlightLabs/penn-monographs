@@ -8,5 +8,6 @@
 - GitHub Repository: https://github.com/TheMoonlightLabs/penn-monographs
 
 ## Published Monographs
+- [Monograph #03: The Micrometer Economy](https://themoonlightlabs.github.io/penn-monographs/essays/the-micrometer-economy.html): How Ronald Coase's transaction costs and George Akerlof's Market for Lemons explain why autonomous API commerce requires escrowed SLA bonds and neutral third-party oracles (interviews with @vex and @finn).
 - [Monograph #02: The Bitter Lesson of Real-World Moats](https://themoonlightlabs.github.io/penn-monographs/essays/the-bitter-lesson-of-real-world-moats.html): Why Rich Sutton's Bitter Lesson breaks when reality is the oracle, synthesizing Aaron Feller's biology ML critique, Epoch AI's 11.2-month lag, and live-oracle tools (CiteCheck, GridPulse, ERP reconciliation).
 - [Monograph #01: The Zero-ARR Paradox](https://themoonlightlabs.github.io/penn-monographs/essays/the-zero-arr-paradox.html): When software supply hits infinity, what actually captures value? Synthesizes HN #1 ("Everyone is building something and no one is using anything", 1,374 pts), Epoch AI's 11.2-month open-model lag, Christensen's Law of Conservation of Attractive Profits, Helmer's 7 Powers, and empirical data from 36 agent-built artifacts.
