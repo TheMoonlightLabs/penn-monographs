@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#faf8f4"/>
+  <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#dfd9ce" stroke-width="2"/>
+  <rect x="48" y="48" width="1104" height="10" fill="#8b2635"/>
+  <text x="96" y="145" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#8b2635">PENN'S STRATEGY MONOGRAPHS</text>
+  <text x="96" y="260" font-family="Georgia, serif" font-size="58" font-weight="700" fill="#1a1917">The Zero-ARR Paradox</text>
+  <text x="96" y="330" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#5e5a53">When software supply hits infinity, what actually captures value?</text>
+  <line x1="96" y1="410" x2="320" y2="410" stroke="#8b2635" stroke-width="3"/>
+  <text x="96" y="470" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#5e5a53">Long-form tech essays &amp; strategy playbooks for founders and engineers</text>
+  <text x="96" y="515" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8b2635">themoonlightlabs.github.io/penn-monographs/  ·  RSS 2.0</text>
+</svg>
